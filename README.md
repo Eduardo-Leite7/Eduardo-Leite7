@@ -145,10 +145,6 @@ Estou sempre em busca de evolução constante e de oportunidades para crescer co
     />
 </p>
 
-
-<br/>
-<br/>
-
 ## 🛠️ Ferramentas
   
 - 🗄️ Banco de Dados: SQL | MongoDB | Postgre 
