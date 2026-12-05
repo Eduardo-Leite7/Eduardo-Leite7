@@ -139,10 +139,10 @@ Estou sempre em busca de evolução constante e de oportunidades para crescer co
 ## 📊 Porcentagem de Linguagens
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardo-Leite7&layout=normal&langs_count=10&stats_format=percentages&theme=github_dark&hide_border=true&hide_title=true&card_width=500"
-    alt="Porcentagem das linguagens utilizadas nos projetos"
-  />
+    <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Eduardo-Leite7&layout=normal&langs_count=10&theme=github_dark&hide_border=true&hide_title=true&card_width=500"
+        alt="Porcentagem das linguagens utilizadas nos projetos"
+    />
 </p>
 
 
