@@ -31,7 +31,7 @@ Estou sempre em busca de evolução constante e de oportunidades para crescer co
     </a>
 </p>
 
-## 🤖 Linguagens e Ferramentas
+## 🤖 Linguagens
 
 <img 
     align="left" 
